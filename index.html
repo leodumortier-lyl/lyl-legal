@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — SARL LYL</title>
+<meta name="claude:search" content="Politique de confidentialité des apps Forge pour Jira Cloud éditées par SARL LYL (Contrôles, L'Atelier des vues), en français et en anglais. Page de texte sobre, type mémo juridique, avec sections numérotées par thème. Aussi appelée privacy policy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+/* VOICE: formel, sobre, un mémo bien composé.
+   IDEA: une page de conditions imprimée, noir sur blanc.
+   PICTURE: aucun visuel, la typographie et le tableau des données portent la page.
+   COLOUR and TYPE: encre sur blanc, un bleu Jira discret pour les liens ; IBM Plex Sans.
+   LAYOUT: une colonne de 70 caractères, sommaire en tête, versions FR puis EN. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15181c);--ink:light-dark(#1b1f24,#e6e8eb);--mute:light-dark(#5b636d,#a2a9b2);--line:light-dark(#dfe3e8,#2c3239);--link:light-dark(#0b5cd5,#7fb2ff);--soft:light-dark(#f4f6f8,#1d2126)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:46rem;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-size:clamp(28px,4.5vw,40px);line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:21px;line-height:1.25;margin:2.2em 0 .5em}
+h3{font-size:17px;margin:1.6em 0 .3em}
+p,li{max-width:70ch}a{color:var(--link)}
+.meta{color:var(--mute);font-size:14.5px;margin:0}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin:1.4em 0 0}
+.toc a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14.5px}
+.toc a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.sum{background:var(--soft);border-radius:10px;padding:16px 20px;margin:1.6em 0}
+.sum p{margin:.2em 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:.8em 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13.5px}
+hr{border:0;border-top:1px solid var(--line);margin:3em 0}
+.blank{border-bottom:1px dashed var(--mute);padding:0 2px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1 id="fr">Politique de confidentialité</h1>
+<p class="meta">Apps Forge pour Jira Cloud éditées par SARL LYL : « Contrôles » et « L'Atelier des vues ». Dernière mise à jour : 11 décembre 2026.</p>
+<nav class="toc" aria-label="Langue"><a href="#fr">Français</a><a href="#en">English</a></nav>
+
+<div class="sum">
+<p><strong>En bref :</strong> l'éditeur ne collecte, ne reçoit et ne conserve aucune donnée. Les apps s'exécutent dans votre navigateur, lisent Jira avec vos propres droits et ne transmettent rien en dehors d'Atlassian.</p>
+</div>
+
+<h2>1. Éditeur</h2>
+<p>SARL LYL, représentée par son gérant, Léo Dumortier. Contact : <span class="blank">adresse e-mail à compléter</span>.</p>
+
+<h2>2. Fonctionnement des apps</h2>
+<p>Les apps sont construites sur Atlassian Forge. Leur code est hébergé par Atlassian et s'exécute uniquement dans le navigateur de l'utilisateur, lorsqu'il ouvre la page de l'app dans Jira. Elles n'ont aucun serveur propre, aucun backend et aucune autorisation de communiquer avec un domaine extérieur à Atlassian.</p>
+<p>Les données Jira (tickets, champs, statuts, personnes, boards, filtres) sont lues au moyen des API d'Atlassian, avec les permissions de l'utilisateur connecté. Un utilisateur ne voit donc dans les apps que ce qu'il peut déjà voir dans Jira.</p>
+
+<h2>3. Données collectées par l'éditeur</h2>
+<p>Aucune. SARL LYL ne reçoit aucune donnée de vos sites Jira ni de vos utilisateurs : pas de compte, pas de télémétrie, pas d'outil de mesure d'audience, pas de cookie déposé par les apps, pas de journal applicatif.</p>
+
+<h2>4. Données conservées dans le navigateur</h2>
+<p>Pour éviter de ressaisir les réglages, les apps enregistrent certaines informations dans le stockage local du navigateur de l'utilisateur. Elles restent sur son poste et ne sont transmises à personne.</p>
+<table class="stack">
+<thead><tr><th>Contenu</th><th>Stockage</th><th>Durée</th></tr></thead>
+<tbody>
+<tr><td>Réglages des vues : requêtes JQL, colonnes, contrôles, choix d'affichage</td><td>localStorage</td><td>Jusqu'à effacement par l'utilisateur</td></tr>
+<tr><td>Équipe de la vue Capacitaire (L'Atelier des vues) : nom affiché, identifiant de compte Atlassian, profil et taux de disponibilité saisis par l'utilisateur</td><td>localStorage</td><td>Jusqu'à effacement par l'utilisateur</td></tr>
+<tr><td>Derniers résultats de la vue Tableur (L'Atelier des vues)</td><td>sessionStorage</td><td>Effacés à la fermeture de l'onglet</td></tr>
+</tbody>
+</table>
+<p>Une fonction d'export permet à l'utilisateur, à son initiative, de copier ou télécharger une configuration (sans donnée de ticket) pour la transmettre à un collègue.</p>
+
+<h2>5. Atlassian</h2>
+<p>L'hébergement du code et l'accès aux données Jira relèvent d'Atlassian, selon ses propres conditions et sa politique de confidentialité : <a href="https://www.atlassian.com/legal/privacy-policy">atlassian.com/legal/privacy-policy</a>. Les données Jira restent stockées dans votre site Jira, à l'emplacement choisi par votre organisation.</p>
+
+<h2>6. Vos droits</h2>
+<p>L'éditeur ne détenant aucune donnée vous concernant, les demandes relatives aux données de Jira (accès, rectification, suppression) sont à adresser à l'administrateur de votre site Jira ou à Atlassian. Les données conservées dans le navigateur peuvent être supprimées à tout moment en effaçant les données de site du navigateur, ou depuis les apps (suppression des contrôles, des membres d'équipe).</p>
+
+<h2>7. Modifications</h2>
+<p>Toute évolution des apps qui modifierait ces pratiques sera reflétée sur cette page, avec sa date de mise à jour. Un ajout de permission dans Jira nécessite en outre l'accord d'un administrateur de votre site.</p>
+
+<hr>
+
+<h1 id="en">Privacy policy</h1>
+<p class="meta">Forge apps for Jira Cloud published by SARL LYL: “Contrôles” and “L'Atelier des vues”. Last updated: December 11, 2026.</p>
+
+<div class="sum">
+<p><strong>In short:</strong> the publisher collects, receives and keeps no data. The apps run in your browser, read Jira with your own permissions and send nothing outside Atlassian.</p>
+</div>
+
+<h2>1. Publisher</h2>
+<p>SARL LYL, represented by its manager, Léo Dumortier. Contact: <span class="blank">email address to be completed</span>.</p>
+
+<h2>2. How the apps work</h2>
+<p>The apps are built on Atlassian Forge. Their code is hosted by Atlassian and runs only in the user's browser, when the app page is opened in Jira. They have no server of their own, no back end, and no permission to communicate with any domain outside Atlassian.</p>
+<p>Jira data (issues, fields, statuses, people, boards, filters) is read through Atlassian's APIs with the permissions of the signed-in user, who therefore sees in the apps only what they can already see in Jira.</p>
+
+<h2>3. Data collected by the publisher</h2>
+<p>None. SARL LYL receives no data from your Jira sites or users: no account, no telemetry, no analytics, no cookies set by the apps, no application logs.</p>
+
+<h2>4. Data kept in the browser</h2>
+<p>To avoid re-entering settings, the apps store some information in the user's browser storage. It stays on the user's device and is sent to no one.</p>
+<table class="stack">
+<thead><tr><th>Content</th><th>Storage</th><th>Retention</th></tr></thead>
+<tbody>
+<tr><td>View settings: JQL queries, columns, checks, display choices</td><td>localStorage</td><td>Until cleared by the user</td></tr>
+<tr><td>Team of the Capacitaire view (L'Atelier des vues): display name, Atlassian account ID, role and availability rate entered by the user</td><td>localStorage</td><td>Until cleared by the user</td></tr>
+<tr><td>Latest results of the Tableur view (L'Atelier des vues)</td><td>sessionStorage</td><td>Cleared when the tab is closed</td></tr>
+</tbody>
+</table>
+<p>An export feature lets users, at their own initiative, copy or download a configuration (with no issue data) to share it with a colleague.</p>
+
+<h2>5. Atlassian</h2>
+<p>Code hosting and access to Jira data are provided by Atlassian under its own terms and privacy policy: <a href="https://www.atlassian.com/legal/privacy-policy">atlassian.com/legal/privacy-policy</a>. Jira data remains stored in your Jira site, in the location chosen by your organization.</p>
+
+<h2>6. Your rights</h2>
+<p>As the publisher holds no data about you, requests about Jira data (access, correction, deletion) should be addressed to your Jira site administrator or to Atlassian. Data kept in the browser can be deleted at any time by clearing the browser's site data, or from within the apps (deleting checks or team members).</p>
+
+<h2>7. Changes</h2>
+<p>Any change to the apps that would alter these practices will be reflected on this page with its update date. Adding a permission in Jira also requires approval by an administrator of your site.</p>
+</main>
+<script>{const label=()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}};label();new MutationObserver(label).observe(document.body,{childList:true,subtree:true});}</script>
+</body>
+</html>
